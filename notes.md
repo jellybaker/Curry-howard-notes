@@ -7,3 +7,13 @@ A bit of history too is quite cool - especially the fact that intuitionism denot
 Our judgement of statements are no longer based on any predefined value of that statement bu on the existence of a proof or "construction" of that statement. (then all the four rules or more of inference), negphi is an implication phi \to false. (So basically if you have a proof of phi, it'd turn it into a proof of falsity, which doesn't exist)
 
 set of formulas is defined as whatever the costruction is. 
+
+Note the tree structure and the rules to write natural deduction
+
+_R_ is a field of sets over X where X is a set and R is ghe set of subsets of X such that it is closed under union, intersection and complement. A valuation in R is a map v: PV -> _R_ where PV is the propositional variables. So every proposition maps to some subset, which shows how many elements of that set are being modelled by that statement kind of? (maybe wrong terminology).
+
+Boolean Algebra is an algaebraic system of the form _B_ = <B, union, intersection, -, 0, 1>
+
+So basically, Field of sets and the 0,1 algebra that we know are all following boolean algebra in the sense that, it follows the rules that a boolean algebra should follow. 
+
+
