@@ -16,4 +16,11 @@ Boolean Algebra is an algaebraic system of the form _B_ = <B, union, intersectio
 
 So basically, Field of sets and the 0,1 algebra that we know are all following boolean algebra in the sense that, it follows the rules that a boolean algebra should follow. 
 
+Boolean Algebra had the laws where:
+- Union, intersection are associative and commutative
+- distribution laws over intersection and union hold
+- 
+
+### Heyting Algebra for Intuitionistic Logic:
+
 
