@@ -23,3 +23,27 @@ Boolean Algebra had the laws where:
 - $-a union a = 1$ and $-a inter a = 0$
 
 The relation $<=$ defined by a $<=$ b iff $a union b = b$ is a partial order in every boolean algebra, and the oeprations $inter$, $union$ are the gl and lub operations w.r.t this order. 
+
+In a heyting Algebra, we see that It is defined by $(H, <=, and, or, top, bot )$ and an extra operation $=>$ which is a half implication. This algebra is not Boolean logic and is based on intuitionistic logic where $p or not p = top$ is not always true. The $<=$ comes from Boolean Algebra and hence uses the similar idea, but the meaning of it is different in the sense that, $<=$ corresponds to entails in logic. If $a <= b$ means a proves b or $a -> b = top$ in Boolean logic. In Heyting Algebra, $c and a <= b <=> c <= (a => b)$. Here $not a$ is defined as $a => bot$, so if you give a proof of a, it gives the proof of bot. Hence to investigate.
+
+- $a and not a = bot$ is always true because you cannot have the proof of a and not a both
+- $not not a <= a$ is not always true. To break it down: it is impossible $not a$ to be true. Hence if you give it a proof of $not a$ you get a proof of bot, but this is not the proof of a basically. 
+- $a <= not not a$ is always true? If $a$ is true then it is impossible for $not a$ to be true. Well that is because $a and not a = bot$.
+- $a or not a = top$ is not always true. It's not necessary for us to have a proof of atleast one. 
+
+Note, Heyting Algebra argues on the existence of the proof of a statement whereas Boolean Algebra argues on the existence of the truthfulness of a statement.
+
+We have Kripke's semantics where we talk about different worlds of knowledge. Here, a Kripke Model is a tuple $CC = (C, forces, <=)$ where $C$ is a non empty set whose elements are possible states/worlds, and $<=$ is a partial order on C and $forces$ is a binary relation between elements of $C$ and propositional variables such that it follows the monotonicity condition: if $c<=c'$ and $c forces p$ then $c' forces p$. The basic idea is that knowledge always grows and any world greater than equal to some other world will have true statements that are true in the smaller world.
+
+So, how this models intuitionistic logic is that, if something is not true right now it could be true or false later, as our knowledge grows.
+ 
+We can extend this to compound formulas by adding $and, or, -> and bot$:
+- $c forces phi and psi$ iff $c forces phi$ and $c forces psi$
+- $c forces phi or psi$ iff $c forces phi$ or $c forces psi$
+- $c forces phi -> psi$ iff ($c' forces phi$ and $forall c<=c'$) $c' forces psi$
+- $c forces bot$ never happens
+
+Hence if $CC forces phi$ then $forall c in C, c forces phi$.
+Hence also negation is defined as $c forces not phi$ iff $c' forces.not phi forall c<=c'$
+
+Filters were used to talk about Heyting algebras and we proved something important, that is if $tack.r phi or psi$ (if $phi or psi$ is a theorem) then either $tack.r phi$ or $tack.r psi$ - basically if we have a proof of $tack.r phi or psi$ then we must have the proof of $phi$ or $psi$. So, in one way this is also the intro rule, that is if I have a proof of $phi$ then I have a proof od $phi or psi$. Which means you can never prove a disjunction without proving any of it's parts. Hence, the last step must always be an intro rule of a disjunction. OMG.
