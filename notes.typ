@@ -46,4 +46,14 @@ We can extend this to compound formulas by adding $and, or, -> and bot$:
 Hence if $CC forces phi$ then $forall c in C, c forces phi$.
 Hence also negation is defined as $c forces not phi$ iff $c' forces.not phi forall c<=c'$
 
-Filters were used to talk about Heyting algebras and we proved something important, that is if $tack.r phi or psi$ (if $phi or psi$ is a theorem) then either $tack.r phi$ or $tack.r psi$ - basically if we have a proof of $tack.r phi or psi$ then we must have the proof of $phi$ or $psi$. So, in one way this is also the intro rule, that is if I have a proof of $phi$ then I have a proof od $phi or psi$. Which means you can never prove a disjunction without proving any of it's parts. Hence, the last step must always be an intro rule of a disjunction. OMG.
+Filters were used to talk about Heyting algebras and we proved something important, that is if $tack.r phi or psi$ (if $phi or psi$ is a theorem) then either $tack.r phi$ or $tack.r psi$ - basically if we have a proof of $tack.r phi or psi$ then we must have the proof of $phi$ or $psi$. So, in one way this is also the intro rule, that is if I have a proof of $phi$ then I have a proof od $phi or psi$. Which means you can never prove a disjunction without proving any of it's parts. Hence, the last step must always be an intro rule of a disjunction. OMG. Compared to classical logic where I can prove $p or q$ by without proving the truthfulness of any of the specific underlying statements.
+
+Similar to Frege in spirit, we have IPC (the implication fragment) when we throw out every other connective except implication, and we find that it is complete.
+
+Firstly, the axiom scheme: $Gamma, phi tack phi$
+Implication introduction: $-> I$
+Implication elimination; $-> E$ (Modus ponens)
+
+Which means, we can add a make a function (intro) and we can apply a function (elim). 
+
+Also if an implication formula can be proved in the intuitionistic logic framework then it can be proved in the implication fragment as well.
