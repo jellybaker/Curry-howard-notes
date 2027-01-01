@@ -50,10 +50,10 @@ Filters were used to talk about Heyting algebras and we proved something importa
 
 Similar to Frege in spirit, we have IPC (the implication fragment) when we throw out every other connective except implication, and we find that it is complete.
 
-Firstly, the axiom scheme: $Gamma, phi tack phi$
-Implication introduction: $-> I$
-Implication elimination; $-> E$ (Modus ponens)
+- Firstly, the axiom scheme: $Gamma, phi tack phi$
+- Implication introduction: $-> I$
+- Implication elimination; $-> E$ (Modus ponens)
 
-Which means, we can add a make a function (intro) and we can apply a function (elim). 
+Which means, we can make a function (intro) and we can apply a function (elim). 
 
 Also if an implication formula can be proved in the intuitionistic logic framework then it can be proved in the implication fragment as well.
